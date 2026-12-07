@@ -125,6 +125,23 @@ An independent research project exploring cervical cytology image analysis, from
 - Frozen DINOv2 ViT-S/14 feature extraction with balanced logistic regression, RBF SVM and multiscale comparisons.
 - Prepared a 40-case blinded expert-review package; independent specialist review remains pending.
 
+#### Working application preview
+
+Actual Windows-hosted Streamlit application screenshots, captured on 8 December 2026.
+
+<a href="./assets/cervical-studio-home.webp"><img src="./assets/cervical-studio-home.webp" width="100%" alt="Cytology Review Studio research workspace with model checkpoints and nonclinical-use warning" /></a>
+
+<p align="center"><em>Research workspace — checkpoint selection, image review, experimental detection and dataset readiness.</em></p>
+
+<details>
+<summary>View historical model comparison across 600 images</summary>
+
+<a href="./assets/cervical-batch-comparison.webp"><img src="./assets/cervical-batch-comparison.webp" width="100%" alt="Saved historical comparison of ResNet50 V2, V3 and V4 predictions" /></a>
+
+The three checkpoints agreed on 296 of 600 historical image records (49.33%) and disagreed on 304 (50.67%). Filename-derived reference classes were not independently verified, and these data informed development. Agreement is not accuracy or clinical validation.
+
+</details>
+
 **Research evidence**
 
 <img src="./assets/cervical-cytology-research-evidence.svg" width="100%" alt="Reported cervical cytology evaluation metrics and class-specific recall, including limitations" />
