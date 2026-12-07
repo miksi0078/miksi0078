@@ -87,7 +87,7 @@ The ongoing course has teaching materials prepared through six lectures, coverin
 
 **My responsibilities:** Curriculum planning, preparation of slides and Jupyter notebooks, concept explanation, practice exercises and learner guidance.
 
-[Explore the teaching portfolio and lecture roadmap](https://github.com/miksi0078/BSAI-Python-Track/tree/main/Teaching/Python-for-Engineers)
+[Explore Python for Engineers — complete lectures, slides, notebooks and practice materials](https://github.com/miksi0078/Python-for-Engineers)
 
 ## Selected academic & technical work
 
