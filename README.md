@@ -83,6 +83,34 @@ Kitchen order information and preparation workflow.
 
 ---
 
+### Student Mail Triage — AI-Powered Email Automation
+
+**Status:** Windows release candidate 1.0.1 · Functional prototype with live integration evidence · Private repository
+
+A personal productivity assistant designed to help students identify important university emails, understand deadlines and reduce inbox noise. Incoming university messages can be redirected to Gmail, where a Windows worker processes new Inbox messages using a locally hosted Qwen model through Ollama.
+
+**Implemented capabilities**
+
+- HIGH/LOW email classification with action items, stated deadlines and concise summaries.
+- Gmail sorting: important emails are starred; low-priority messages are moved without deletion.
+- Windows desktop viewer with saved results and Start/Stop controls.
+- Optional HIGH-priority WhatsApp alerts through the WhatsApp Cloud API.
+- Persistent processing state and duplicate-prevention safeguards.
+
+**Technology:** Python · Local Qwen / Ollama · Gmail IMAP · SQLite · Windows DPAPI · WhatsApp Cloud API
+
+#### Email processing workflow
+
+<img src="./assets/student-mail-triage-workflow.svg" width="100%" alt="Student Mail Triage email classification and notification workflow" />
+
+**Documented validation:** 68 automated offline checks passed in the earlier build and Windows installation. The release candidate's follow-up summary guard passed 70 offline checks in the build environment. Gmail scanning and sorting, desktop display and the automatic HIGH-email-to-WhatsApp path have been observed live; follow-up live acceptance, LOW suppression and startup verification remain pending.
+
+**Limitations:** Requires an awake Windows computer, internet connectivity and a running local model. AI-generated classifications require human review. WhatsApp integration remains a developer/test integration.
+
+*The repository remains private. No mailbox contents, personal messages, account credentials or phone numbers are published.*
+
+---
+
 ### Cancer Cell Detection — Applied AI Research
 
 **Status:** Exploratory research and development · **Not yet released**
