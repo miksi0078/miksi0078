@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="790" viewBox="0 0 1120 790">
+<rect width="1120" height="790" fill="#f4f7fb"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#64748b"/></marker></defs>
+<text x="45" y="55" font-family="Arial" font-size="28" font-weight="bold" fill="#15334d">Email journey: what happens next</text>
+<text x="45" y="90" font-family="Arial" font-size="17" fill="#50677e">Student Mail Triage | Muhammad Ilyas | Windows release candidate 1.0.1</text>
+<line x1="360" y1="175" x2="415" y2="175" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="715" y1="175" x2="770" y2="175" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="900" y1="215" x2="900" y2="280" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="900" y1="280" x2="245" y2="280" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="245" y1="280" x2="245" y2="310" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="575" y1="280" x2="575" y2="310" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="900" y1="280" x2="900" y2="310" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="245" y1="390" x2="245" y2="480" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="395" y1="520" x2="430" y2="520" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="730" y1="520" x2="765" y2="520" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="570" y1="560" x2="570" y2="635" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="60" y="135" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="74" y="165" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">New Gmail Inbox message</text>
+<text x="74" y="192" font-family="Arial" font-size="15" fill="#36516a">Old baseline messages are skipped</text>
+<rect x="415" y="135" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="429" y="165" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">Extract and classify</text>
+<text x="429" y="192" font-family="Arial" font-size="15" fill="#36516a">Local Qwen + configured rules</text>
+<rect x="770" y="135" width="290" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="784" y="165" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">Saved result</text>
+<text x="784" y="192" font-family="Arial" font-size="15" fill="#36516a">Action, deadline, 2-3 bullets</text>
+<rect x="95" y="310" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="109" y="340" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">HIGH</text>
+<text x="109" y="367" font-family="Arial" font-size="15" fill="#36516a">Star Gmail copy; show desktop</text>
+<rect x="425" y="310" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="439" y="340" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">LOW</text>
+<text x="439" y="367" font-family="Arial" font-size="15" fill="#36516a">Move to Filtered-Noise</text>
+<rect x="755" y="310" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="769" y="340" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">Needs review</text>
+<text x="769" y="367" font-family="Arial" font-size="15" fill="#36516a">Oversized/empty input not classified</text>
+<rect x="95" y="480" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="109" y="510" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">Phone eligible?</text>
+<text x="109" y="537" font-family="Arial" font-size="15" fill="#36516a">Enabled + current reply window</text>
+<rect x="430" y="480" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="444" y="510" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">Provider accepts</text>
+<text x="444" y="537" font-family="Arial" font-size="15" fill="#36516a">Acceptance is not delivery</text>
+<rect x="765" y="480" width="300" height="80" rx="10" fill="#e5f4f1" stroke="#158174"/>
+<text x="779" y="510" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">Phone received</text>
+<text x="779" y="537" font-family="Arial" font-size="15" fill="#36516a">User can confirm alert Ref</text>
+<rect x="350" y="635" width="420" height="70" rx="10" fill="#fff2d7" stroke="#ac7622"/>
+<text x="364" y="665" font-family="Arial" font-size="19" font-weight="bold" fill="#17354c">Uncertain send or interrupted request</text>
+<text x="364" y="692" font-family="Arial" font-size="15" fill="#36516a">Hold for review; no automatic resend</text>
+<text x="45" y="750" font-family="Arial" font-size="14" fill="#4c6072">LOW messages never create a phone alert. The hold/review state is implemented; amber marks an exception path.</text></svg>
