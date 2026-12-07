@@ -111,20 +111,37 @@ A personal productivity assistant designed to help students identify important u
 
 ---
 
-### Cancer Cell Detection — Applied AI Research
+### Cervical Cytology AI Studio — Computer Vision & Medical Imaging Research
 
-**Status:** Exploratory research and development · **Not yet released**
+**Status:** Functional research prototype with documented experiments · Not clinically validated
 
-An ongoing project exploring the application of machine learning and computer vision to cancer cell detection in medical imagery.
+An independent research project exploring cervical cytology image analysis, from convolutional neural networks and experimental cell detection to pretrained vision-transformer features and more rigorous grouped evaluation.
 
-**Planned research direction**
+**Documented work (research snapshot: 1 November 2026)**
 
-- Evaluate suitable annotated medical-image datasets.
-- Explore image preprocessing and candidate detection or classification methods.
-- Assess model performance using appropriate evaluation metrics and independent test data.
-- Document reproducibility, limitations and potential sources of error.
+- ResNet50 and four ResNet18 model experiments; experimental six-class YOLO11n detection.
+- Streamlit image-review studio with class probabilities, Grad-CAM, batch inspection and CSV export.
+- APCData and RIVA dataset studies, duplicate audits, crop preparation and candidate-slide-group evaluation.
+- Frozen DINOv2 ViT-S/14 feature extraction with balanced logistic regression, RBF SVM and multiscale comparisons.
+- Prepared a 40-case blinded expert-review package; independent specialist review remains pending.
 
-*This is an educational research initiative, not a clinical diagnostic system. No completed model, validated accuracy or clinical performance is claimed.*
+**Research evidence**
+
+<img src="./assets/cervical-cytology-research-evidence.svg" width="100%" alt="Reported cervical cytology evaluation metrics and class-specific recall, including limitations" />
+
+| Evaluation | Macro-F1 |
+|:---|---:|
+| DINOv2 180px, grouped development CV | 0.2909 |
+| DINOv2 128px, grouped development CV | 0.3159 |
+| Selected DINOv2 128px, one-time reserved-group evaluation | 0.3226 |
+
+The reserved evaluation covered 779 selected annotated cell-centred crops from 217 image patches and 22 candidate slide groups. Reported accuracy was 73.43%, below the approximately 83.7% majority-class accuracy baseline. ASCUS and ASC-H recall were 10% and 0%, respectively. Patient independence was not fully established, and end-to-end detector/classifier performance has not been validated.
+
+**Technology:** Python · PyTorch · ResNet · YOLO11n · DINOv2 · scikit-learn · Streamlit · Grad-CAM
+
+**Research references:** [RIVA dataset](https://doi.org/10.5281/zenodo.17288879) · [DINOv2 implementation](https://github.com/facebookresearch/dinov2)
+
+*Figures are taken from the supplied research report and experiment summary CSV, not independently reproduced. This is educational research, not a clinical diagnostic system; no patient-level diagnostic accuracy or clinical readiness is claimed. Raw microscopy images and model weights are not published here.*
 
 ---
 
