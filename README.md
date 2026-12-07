@@ -77,6 +77,18 @@ An ongoing project exploring the application of machine learning and computer vi
 An ongoing exploration of retrieval-augmented generation (RAG), Pashto dictionary retrieval and grounded multilingual literary explanations, intended to complement the Dewan literature platform.
 
 
+## Teaching & technical mentorship
+
+### Python for Engineers — One-to-One Tutoring
+
+I teach Python programming to a mechanical engineering professional, using engineering-oriented examples, live code walkthroughs, dry runs, debugging exercises and practical projects.
+
+The ongoing course has teaching materials prepared through six lectures, covering Python fundamentals, conditional statements, for loops, while loops, nested loops and a Smart Parking Management System capstone.
+
+**My responsibilities:** Curriculum planning, preparation of slides and Jupyter notebooks, concept explanation, practice exercises and learner guidance.
+
+[Explore the teaching portfolio and lecture roadmap](https://github.com/miksi0078/BSAI-Python-Track/tree/main/Teaching/Python-for-Engineers)
+
 ## Selected academic & technical work
 
 | Repository | Focus |
