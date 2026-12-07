@@ -49,6 +49,36 @@ MiksiPOS is a locally installed Windows point-of-sale system designed for cafés
 
 **Current stage:** Pre-release development and validation. Commercial readiness and pilot deployment remain subject to acceptance testing.
 
+#### Application preview — CP07
+
+Actual screenshots from pre-release Windows testing, using test data. These previews demonstrate selected workflows, not final commercial acceptance.
+
+<a href="./assets/miksipos-cp07-counter.webp"><img src="./assets/miksipos-cp07-counter.webp" width="100%" alt="MiksiPOS CP07 counter ordering and cashier workspace" /></a>
+
+<p align="center"><em>Counter register — product browsing, order entry and checkout workflow.</em></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/miksipos-cp07-delivery.webp"><img src="./assets/miksipos-cp07-delivery.webp" width="100%" alt="MiksiPOS delivery ordering workspace" /></a>
+<br/><strong>Delivery ordering</strong><br/>Channel-specific pricing and delivery workflow.
+</td>
+<td width="50%" valign="top">
+<a href="./assets/miksipos-cp07-menu.webp"><img src="./assets/miksipos-cp07-menu.webp" width="100%" alt="MiksiPOS menu management workspace" /></a>
+<br/><strong>Menu administration</strong><br/>Product management, pricing and variations.
+</td>
+</tr>
+</table>
+
+<details>
+<summary>View kitchen ticket preview</summary>
+
+<a href="./assets/miksipos-cp07-kitchen-ticket.webp"><img src="./assets/miksipos-cp07-kitchen-ticket.webp" width="100%" alt="MiksiPOS kitchen ticket preview during testing" /></a>
+
+Kitchen order information and preparation workflow.
+
+</details>
+
 *This is a closed-source commercial product. Its source code, internal licensing implementation and confidential business information are not publicly distributed.*
 
 ---
