@@ -1,37 +1,63 @@
-<!-- Muhammad Ilyas | Developer Profile -->
+<!-- Muhammad Ilyas | Developer Portfolio -->
 
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Muhammad Ilyas — Artificial Intelligence Undergraduate, Python and C++" />
+<img src="./hero.svg" width="100%" alt="Muhammad Ilyas — Artificial Intelligence Undergraduate | Applied AI and Software Product Development" />
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=500&amp;size=19&amp;duration=3500&amp;pause=1200&amp;color=2778C8&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=48&amp;lines=Software+Development+%7C+C%2B%2B+%26+Python;Data+Analysis+%7C+Problem+Solving;Exploring+Machine+Learning+%26+AI" alt="Animated introduction: Software development, data analysis, and AI" />
-</a>
-
-<p>
-  <a href="https://github.com/miksi0078?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-0F2742?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore GitHub projects" /></a>
-  <a href="https://github.com/miksi0078"><img src="https://img.shields.io/badge/GitHub_Profile-176B84?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
-</p>
+[**Explore Dewan**](https://dewan-lovat.vercel.app) · [**View repositories**](https://github.com/miksi0078?tab=repositories)
 
 </div>
 
-## Profile
+## About me
 
-I am **Muhammad Ilyas**, a fifth-semester **BS Artificial Intelligence** student at the **University of Central Punjab (UCP), Lahore**.
+I am **Muhammad Ilyas**, a fifth-semester **BS Artificial Intelligence** student at the **University of Central Punjab (UCP), Lahore, Pakistan**.
 
-My work is rooted in programming fundamentals, object-oriented design, and practical problem-solving. I build C++ projects, study Python and data analysis, and explore how these foundations apply to machine learning and software systems.
+My interests span applied AI, software product development, data analysis and digital preservation. I combine programming fundamentals with AI-assisted development, focusing on problem definition, product design, testing, documentation and iterative improvement.
 
-> My approach: understand the fundamentals, build working software, document what I learn, and improve through iteration.
+I am interested in internship opportunities, research collaboration and projects that solve meaningful real-world problems.
 
-## Technical Toolkit
+## Flagship project
 
-**Programming**
+### Dewan — Multilingual Pashto Literature Platform
+
+A web platform for discovering, reading and preserving Pashto poetry and literary heritage. It brings together poet collections, multilingual content, search, media and administrative content management.
+
+**Status:** Deployed web application; ongoing improvement.
+
+**Stack:** Next.js · TypeScript · React · Tailwind CSS · Supabase · Vercel
+
+<a href="https://dewan-lovat.vercel.app"><img src="https://raw.githubusercontent.com/miksi0078/dewan/main/screenshots/dewan-desktop.png" width="100%" alt="Dewan desktop homepage" /></a>
+
+[Live website](https://dewan-lovat.vercel.app) · [Repository and architecture](https://github.com/miksi0078/dewan)
+
+## Currently building & researching
+
+| Project | Focus | Status |
+|:---|:---|:---|
+| **MiksiPOS** | Offline-first Windows point-of-sale software for cafés and restaurants; product design, reliability, testing and business continuity. | In development and testing · Proprietary, not open source |
+| **Dewan Engine** | Pashto language processing, retrieval-augmented generation (RAG), dictionary retrieval and grounded literary explanations. | Research and development · Not yet released |
+| **Cancer Cell Detection** | Exploring machine learning and computer vision for cancer cell detection. | Ongoing exploratory research · No validated results claimed |
+
+These projects are in progress; their current status is distinct from completed or deployed work.
+
+## Selected academic & technical work
+
+| Repository | Focus |
+|:---|:---|
+| [Mental Health Tracker](https://github.com/miksi0078/Mental-Health-Tracker-CPP) | C++ OOP, file handling, rule-based interaction and terminal analytics. Educational, not a clinical tool. |
+| [Statistical Analysis & Hypothesis Testing](https://github.com/miksi0078/Statistical-Analysis-Hypothesis-Testing) | Descriptive statistics, probability distributions, confidence intervals and hypothesis testing in Excel. |
+| [Python Data Science & AI Foundations](https://github.com/miksi0078/BSAI-Python-Track) | Python notebooks, exercises, introductory AI labs and projects. |
+| [Student Information System](https://github.com/miksi0078/Student-Information-System) | C++ classes, encapsulation and object-oriented design. |
+| [C++ String Toolkit](https://github.com/miksi0078/cpp-string-toolkit) | Collaborative introductory string manipulation project. |
+
+[View all repositories](https://github.com/miksi0078?tab=repositories)
+
+## Technical interests & toolkit
+
+**Programming and data foundations**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Data analysis and scientific computing**
-
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
@@ -43,45 +69,14 @@ My work is rooted in programming fundamentals, object-oriented design, and pract
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-**Currently learning:** machine learning fundamentals, SQL, Apache Spark, and PySpark.
+**Project experience:** AI-assisted web development, requirements engineering, software acceptance testing and technical documentation.
 
-## Selected Work
+**Currently exploring:** machine learning, NLP, retrieval-augmented generation, computer vision, SQL and distributed data processing.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>01 / Python Foundations</h3>
-<p>Programming exercises and Jupyter notebooks documenting my transition from C++ to Python and introductory AI coursework.</p>
-<p><code>Python</code> <code>Jupyter</code> <code>NumPy</code> <code>Pandas</code></p>
-<a href="https://github.com/miksi0078/BSAI-Python-Track"><strong>View repository</strong></a>
-</td>
-<td width="50%" valign="top">
-<h3>02 / Mental Health Tracker</h3>
-<p>Console-based C++ application featuring mood tracking, persistent storage, rule-based responses, and text-based analytics.</p>
-<p><code>C++</code> <code>OOP</code> <code>File I/O</code></p>
-<a href="https://github.com/miksi0078/Mental-Health-Tracker-CPP"><strong>View repository</strong></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>03 / Statistical Analysis</h3>
-<p>Academic work exploring descriptive statistics, probability distributions, confidence intervals, and hypothesis testing.</p>
-<p><code>Excel</code> <code>Statistics</code> <code>Hypothesis Testing</code></p>
-<a href="https://github.com/miksi0078/Statistical-Analysis-Hypothesis-Testing"><strong>View repository</strong></a>
-</td>
-<td width="50%" valign="top">
-<h3>04 / Student Information System</h3>
-<p>A C++ project demonstrating class design, encapsulation, constructors, destructors, and other object-oriented concepts.</p>
-<p><code>C++</code> <code>OOP</code> <code>Software Design</code></p>
-<a href="https://github.com/miksi0078/Student-Information-System"><strong>View repository</strong></a>
-</td>
-</tr>
-</table>
+## Education
 
-<div align="center">
-<a href="https://github.com/miksi0078?tab=repositories"><strong>View all repositories</strong></a>
-</div>
-
+**University of Central Punjab (UCP), Lahore**  
+Bachelor of Science in Artificial Intelligence · Fifth semester
 
 ## GitHub Analytics
 
@@ -116,27 +111,12 @@ My work is rooted in programming fundamentals, object-oriented design, and pract
 
 </div>
 
----
-
-## What I'm Working On
-| Focus | Direction |
-|:---|:---|
-| **Programming** | Writing clearer, more maintainable Python and C++ |
-| **Computer Science** | Data structures, algorithms, and software design |
-| **Data** | Pandas, NumPy, statistical reasoning, and SQL |
-| **AI** | Building foundations in machine learning and distributed data processing |
-
-## Education
-
-**University of Central Punjab (UCP), Lahore**  
-Bachelor of Science in Artificial Intelligence  
-**Current standing:** 5th semester
 
 ## Connect
 
-I am open to learning opportunities, technical collaboration, and conversations about software development, data science, and artificial intelligence.
+Open to internships, learning opportunities and meaningful technical collaboration.
 
-**GitHub:** [github.com/miksi0078](https://github.com/miksi0078)
+[GitHub profile](https://github.com/miksi0078) · [Dewan website](https://dewan-lovat.vercel.app)
 
 ---
 
