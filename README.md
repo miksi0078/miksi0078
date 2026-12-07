@@ -30,15 +30,52 @@ A web platform for discovering, reading and preserving Pashto poetry and literar
 
 [Live website](https://dewan-lovat.vercel.app) · [Repository and architecture](https://github.com/miksi0078/dewan)
 
-## Currently building & researching
+## Product development & AI research
 
-| Project | Focus | Status |
-|:---|:---|:---|
-| **MiksiPOS** | Offline-first Windows point-of-sale software for cafés and restaurants; product design, reliability, testing and business continuity. | In development and testing · Proprietary, not open source |
-| **Dewan Engine** | Pashto language processing, retrieval-augmented generation (RAG), dictionary retrieval and grounded literary explanations. | Research and development · Not yet released |
-| **Cancer Cell Detection** | Exploring machine learning and computer vision for cancer cell detection. | Ongoing exploratory research · No validated results claimed |
+### MiksiPOS — Offline-First Point-of-Sale Software
 
-These projects are in progress; their current status is distinct from completed or deployed work.
+**Status:** Active development and Windows acceptance testing · **Proprietary commercial project**
+
+MiksiPOS is a locally installed Windows point-of-sale system designed for cafés, restaurants and small food businesses. Its goal is to support day-to-day operations even when internet connectivity is unavailable.
+
+**Product scope**
+
+- Counter and delivery ordering, with independent menus and pricing.
+- Order management, payment processing and receipt printing.
+- Sales records, inventory management and business reporting.
+- Backup, recovery and offline business continuity.
+
+**My role:** Product owner, requirements engineering, AI-assisted development coordination, functional testing and commercial acceptance planning.
+
+**Current stage:** Pre-release development and validation. Commercial readiness and pilot deployment remain subject to acceptance testing.
+
+*This is a closed-source commercial product. Its source code, internal licensing implementation and confidential business information are not publicly distributed.*
+
+---
+
+### Cancer Cell Detection — Applied AI Research
+
+**Status:** Exploratory research and development · **Not yet released**
+
+An ongoing project exploring the application of machine learning and computer vision to cancer cell detection in medical imagery.
+
+**Planned research direction**
+
+- Evaluate suitable annotated medical-image datasets.
+- Explore image preprocessing and candidate detection or classification methods.
+- Assess model performance using appropriate evaluation metrics and independent test data.
+- Document reproducibility, limitations and potential sources of error.
+
+*This is an educational research initiative, not a clinical diagnostic system. No completed model, validated accuracy or clinical performance is claimed.*
+
+---
+
+### Dewan Engine — Pashto AI & NLP
+
+**Status:** Research and development · **Not yet released**
+
+An ongoing exploration of retrieval-augmented generation (RAG), Pashto dictionary retrieval and grounded multilingual literary explanations, intended to complement the Dewan literature platform.
+
 
 ## Selected academic & technical work
 
