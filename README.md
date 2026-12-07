@@ -142,6 +142,40 @@ The three checkpoints agreed on 296 of 600 historical image records (49.33%) and
 
 </details>
 
+#### Experimental inference gallery
+
+<details>
+<summary>View model comparison, detection, Grad-CAM and cell inspection</summary>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/cervical-model-comparison.webp"><img src="./assets/cervical-model-comparison.webp" width="100%" alt="ResNet50 V2, V3 and V4 model comparison" /></a>
+<br/><strong>Checkpoint comparison</strong><br/>Inspect model scores and disagreements on a research image.
+</td>
+<td width="50%" valign="top">
+<a href="./assets/cervical-yolo-nms.webp"><img src="./assets/cervical-yolo-nms.webp" width="100%" alt="Experimental YOLO cell detection with bounding boxes and NMS settings" /></a>
+<br/><strong>Experimental cell detection</strong><br/>Inspect predicted boxes, raw scores and overlap suppression settings.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/cervical-gradcam.webp"><img src="./assets/cervical-gradcam.webp" width="100%" alt="Illustrative Grad-CAM overlay alongside the model input" /></a>
+<br/><strong>Grad-CAM visualization</strong><br/>Explore coarse model activation maps; these are not verified lesion locations.
+</td>
+<td width="50%" valign="top">
+<a href="./assets/cervical-cell-inspector.webp"><img src="./assets/cervical-cell-inspector.webp" width="100%" alt="Zoomed cell-region inspection showing a predicted box and image coordinates" /></a>
+<br/><strong>Cell-region inspector</strong><br/>Review individual predicted regions, coordinates and contextual crops.
+</td>
+</tr>
+</table>
+
+Screenshots demonstrate application functionality, not correct diagnoses or validated detection performance. Model-generated annotations and overlays were added by the research application.
+
+**Image attribution:** The project owner reports that the displayed research images are from openly licensed datasets. A likely source is the Brown Multicellular ThinPrep (BMT) dataset, Welch et al. (2024), [dataset DOI](https://doi.org/10.7303/syn55259257), [Scientific Data publication](https://doi.org/10.1038/s41597-024-04328-3), released under CC BY according to the publication. Exact file-level provenance and applicable attribution terms for the displayed examples remain to be confirmed.
+
+</details>
+
 **Research evidence**
 
 <img src="./assets/cervical-cytology-research-evidence.svg" width="100%" alt="Reported cervical cytology evaluation metrics and class-specific recall, including limitations" />
@@ -158,7 +192,7 @@ The reserved evaluation covered 779 selected annotated cell-centred crops from 2
 
 **Research references:** [RIVA dataset](https://doi.org/10.5281/zenodo.17288879) · [DINOv2 implementation](https://github.com/facebookresearch/dinov2)
 
-*Figures are taken from the supplied research report and experiment summary CSV, not independently reproduced. This is educational research, not a clinical diagnostic system; no patient-level diagnostic accuracy or clinical readiness is claimed. Raw microscopy images and model weights are not published here.*
+*Figures are taken from the supplied research report and experiment summary CSV, not independently reproduced. This is educational research, not a clinical diagnostic system; no patient-level diagnostic accuracy or clinical readiness is claimed. No standalone raw dataset or model weights are distributed here; selected application screenshots contain research microscopy image previews.*
 
 ---
 
